@@ -1,0 +1,101 @@
+# hamcontest-arb .gitignore
+# started this in a hurry during CQWW and it shows -- VK3TDX 2024-11-26
+
+# python junk
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# venv hell -- never commit these, Fatima
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# rust / cargo
+target/
+Cargo.lock
+# actually keep Cargo.lock if this becomes a bin crate, ask Dmitri -- TODO
+
+# node (why do we even have node in this project, long story, don't ask)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+package-lock.json
+# ugh
+
+# local contest log uploads -- DO NOT COMMIT THESE
+# had an incident in 2023 where someone pushed W1AW's raw Cabrillo to main, never again
+logs/uploads/
+logs/local/
+*.cbr
+*.cabrillo
+*.log.raw
+scratch_logs/
+tmplog_*
+
+# local config / secrets
+# TODO: move everything to proper secrets manager, filed as #441 but nobody cares
+config.local.yaml
+config.local.toml
+.secrets
+secrets.yaml
+local_settings.py
+*.local.env
+
+# IDE trash
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+# мне не нужны ваши файлы редактора
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# mypy / ruff / type stuff
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# local db / sqlite state (contest scoring scratch)
+*.sqlite
+*.sqlite3
+*.db
+local_scores.json
+
+# docker local overrides
+docker-compose.override.yml
+
+# misc
+*.bak
+*.tmp
+*.orig
+fix_this_later/
